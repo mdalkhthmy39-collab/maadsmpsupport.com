@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAAD SMP | الموقع الرسمي</title>
+<style>
+:root{--bg:#0b1020;--panel:#141d33;--panel2:#1b2945;--gold:#f6c453;--text:#f4f7ff;--muted:#aab6cc;--line:#2c3a56;--red:#ff5d67;--purple:#b18cff;--blue:#67b7ff;--green:#63d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#26365c 0,transparent 32%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:#0b1020eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}.brand{font-weight:900;font-size:23px;color:var(--gold);letter-spacing:1px}
+.links{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:14px}.links a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#171717;font-weight:800;padding:11px 18px;border-radius:12px;border:0;cursor:pointer}
+.hero{padding:76px 0 56px;text-align:center}.eyebrow{color:var(--gold);font-weight:bold}.hero h1{font-size:clamp(38px,7vw,68px);margin:10px 0}.hero p{max-width:650px;margin:0 auto 24px;color:var(--muted)}
+.ip{display:inline-flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:12px;margin:10px}.ip code{direction:ltr;color:var(--gold);font-size:15px}
+section{padding:42px 0}.section-head{text-align:center;margin-bottom:25px}.section-head h2{font-size:30px;margin:0 0 5px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 30px #0002}
+.rank{font-size:20px;font-weight:900;display:flex;justify-content:space-between;align-items:center}.tag{font-size:12px;padding:4px 9px;border-radius:30px;background:#ffffff12;color:var(--muted)}
+.price{font-size:27px;font-weight:900;margin:12px 0 2px}.muted{color:var(--muted);font-size:14px}.card ul{padding-right:20px;color:var(--muted);min-height:75px}
+.owner{color:var(--red)}.admin{color:var(--purple)}.mod{color:var(--blue)}.vip{color:var(--gold)}.mvp{color:#6de0a4}.member{color:#fff}.youtube{color:#ff6262}.helper{color:#69caff}.legend{color:#e9a7ff}
+.feature{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature .card{text-align:center}
+.notice{border:1px solid #8d7134;background:#49391655;color:#ffe5a0;border-radius:14px;padding:14px;margin-top:18px;font-size:13px}
+form{display:grid;gap:12px}input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0d1528;color:var(--text);font:inherit}textarea{min-height:110px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);text-align:center;margin-top:35px}
+@media(max-width:760px){nav{align-items:flex-start;padding:14px 0;flex-direction:column}.grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.hero{padding-top:48px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.links{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">👑 MAAD SMP</a>
+<div class="links"><a href="#home">الرئيسية</a><a href="#store">المتجر</a><a href="#ranks">الرتب</a><a href="#support">الدعم</a></div>
+<a class="btn" href="#store">استكشف المتجر</a>
+</nav></div></header>
+<main>
+<section class="hero wrap" id="home">
+<div class="eyebrow">عالمك • مجتمعك • مغامرتك</div>
+<h1>MAAD <span style="color:var(--gold)">SMP</span></h1>
+<p>مرحباً بك في الموقع الرسمي لسيرفر MAAD SMP. اجمع أصدقاءك، ابنِ عالمك، وكن جزءاً من مجتمعنا.</p>
+<div class="ip"><span>عنوان السيرفر</span><code id="serverIp">maad607smp.aternos.me</code><button class="btn" onclick="copyIp()">نسخ</button></div>
+<p class="muted" id="copyStatus">Java Edition • تحقق من إصدار السيرفر قبل الدخول</p>
+<a class="btn" href="#ranks">شاهد الرتب</a>
+</section>
+
+<section class="wrap">
+<div class="section-head"><h2>ماذا يقدم MAAD SMP؟</h2><p>كل ما تحتاجه لتجربة لعب ممتعة</p></div>
+<div class="feature">
+<div class="card"><div style="font-size:30px">⛏️</div><h3>Survival</h3><p class="muted">ابنِ قاعدتك واستكشف العالم مع اللاعبين.</p></div>
+<div class="card"><div style="font-size:30px">💰</div><h3>اقتصاد ومتاجر</h3><p class="muted">تجارة ومكافآت ونظام رتب.</p></div>
+<div class="card"><div style="font-size:30px">🤝</div><h3>مجتمع عربي</h3><p class="muted">العب مع أصدقائك وشارك اقتراحاتك.</p></div>
+</div>
+</section>
+
+<section class="wrap" id="ranks">
+<div class="section-head"><h2>رتب السيرفر</h2><p>تعرف على الرتب المتاحة في MAAD SMP</p></div>
+<div class="grid">
+<div class="card"><div class="rank owner">OWNER <span class="tag">إدارة</span></div><p class="muted">مالك السيرفر وإدارته الكاملة.</p></div>
+<div class="card"><div class="rank admin">ADMIN <span class="tag">إدارة</span></div><p class="muted">إدارة السيرفر ومتابعة شؤونه.</p></div>
+<div class="card"><div class="rank mod">MOD <span class="tag">إشراف</span></div><p class="muted">الإشراف على اللاعبين والمحادثة.</p></div>
+<div class="card"><div class="rank vip">VIP <span class="tag">مميزة</span></div><p class="muted">رتبة مميزة للاعبين.</p></div>
+<div class="card"><div class="rank mvp">MVP <span class="tag">مميزة</span></div><p class="muted">مزايا إضافية حسب إعدادات السيرفر.</p></div>
+<div class="card"><div class="rank member">MEMBER <span class="tag">أساسية</span></div><p class="muted">رتبة اللاعب الافتراضية.</p></div>
+<div class="card"><div class="rank youtube">YOUTUBER <span class="tag">صناع محتوى</span></div><p class="muted">لصناع المحتوى المعتمدين.</p></div>
+<div class="card"><div class="rank helper">HELPER <span class="tag">مساعدة</span></div><p class="muted">مساعدة اللاعبين والإجابة عن الاستفسارات.</p></div>
+<div class="card"><div class="rank legend">LEGEND <span class="tag">نخبة</span></div><p class="muted">رتبة خاصة وفق نظام السيرفر.</p></div>
+</div>
+</section>
+
+<section class="wrap" id="store">
+<div class="section-head"><h2>🛒 متجر MAAD SMP</h2><p>اختر الرتبة التي تهمك</p></div>
+<div class="grid">
+<div class="card"><div class="rank vip">VIP</div><div class="price">السعر يحدد لاحقاً</div><p class="muted">مزايا VIP التي يحددها مالك السيرفر.</p><button class="btn" onclick="requestItem('VIP')">طلب شراء VIP</button></div>
+<div class="card"><div class="rank mvp">MVP</div><div class="price">السعر يحدد لاحقاً</div><p class="muted">مزايا MVP التي يحددها مالك السيرفر.</p><button class="btn" onclick="requestItem('MVP')">طلب شراء MVP</button></div>
+<div class="card"><div class="rank legend">LEGEND</div><div class="price">السعر يحدد لاحقاً</div><p class="muted">مزايا LEGEND التي يحددها مالك السيرفر.</p><button class="btn" onclick="requestItem('LEGEND')">طلب شراء LEGEND</button></div>
+</div>
+<div class="notice">تنبيه: المتجر حالياً نموذج تجريبي فقط. لا توجد مدفوعات حقيقية أو تسليم تلقائي للرتب مفعّل. يجب إعداد بوابة دفع موثوقة وموافقة ولي الأمر/صاحب الحساب، ثم ربطها بنظام السيرفر قبل استقبال أي مبالغ.</div>
+</section>
+
+<section class="wrap" id="support">
+<div class="section-head"><h2>🎧 الدعم الفني</h2><p>أرسل استفسارك أو اقتراحك</p></div>
+<div class="card">
+<form onsubmit="sendSupport(event)">
+<label>اسم اللاعب<input id="player" required placeholder="اكتب اسمك داخل Minecraft"></label>
+<label>نوع الطلب<select id="kind"><option>مشكلة تقنية</option><option>شكوى لاعب</option><option>اقتراح</option><option>استفسار عن شراء</option></select></label>
+<label>التفاصيل<textarea id="details" required placeholder="اكتب تفاصيل طلبك..."></textarea></label>
+<button class="btn" type="submit">إرسال الطلب</button>
+<p class="muted" id="formStatus">النموذج تجريبي؛ زر الإرسال يفتح رسالة جاهزة ولا يرسلها تلقائياً.</p>
+</form>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 MAAD SMP — الموقع الرسمي التجريبي</div></footer>
+<script>
+function copyIp(){const ip=document.getElementById('serverIp').textContent;navigator.clipboard?.writeText(ip).then(()=>document.getElementById('copyStatus').textContent='تم نسخ عنوان السيرفر!').catch(()=>document.getElementById('copyStatus').textContent='انسخ العنوان يدوياً: '+ip)}
+function requestItem(item){document.getElementById('kind').value='استفسار عن شراء';document.getElementById('details').value='أرغب بالاستفسار عن رتبة '+item;document.getElementById('support').scrollIntoView({behavior:'smooth'})}
+function sendSupport(e){e.preventDefault();const p=document.getElementById('player').value,k=document.getElementById('kind').value,d=document.getElementById('details').value;const body='اسم اللاعب: '+p+'%0Aنوع الطلب: '+k+'%0Aالتفاصيل: '+d;document.getElementById('formStatus').textContent='تم تجهيز رسالة الدعم في تطبيق البريد إذا كان مضبوطاً على جهازك.';window.location.href='mailto:?subject=طلب دعم MAAD SMP&body='+body}
+</script>
+</body></html>
